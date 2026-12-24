@@ -1,0 +1,12 @@
+Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez.
+https://github.com/hugolpz/audio-cmn
+
+Licensed under the Creative Commons Attribution-ShareAlike 4.0 International License.
+Full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Provided as is, without warranties of any kind (see section 5 of the licence).
+
+Voices and changes by Chao China (December 2026):
+- syllables/      voice Chen Wang. Modified: leading/trailing silence trimmed, re-encoded (24 kbps, 22.05 kHz), renamed.
+- words/          voice Yue Tan. Audio unchanged (24k-abr set); a metadata tag may have been added to the files.
+- words-trimmed/  voice Yue Tan. Modified: leading/trailing silence trimmed, re-encoded (24 kbps, 22.05 kHz).
+The modified files are shared under the same licence.
