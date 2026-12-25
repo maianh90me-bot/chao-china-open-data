@@ -38,6 +38,8 @@ button.lk{border:0;padding:0;min-height:44px;color:var(--ac);font-weight:400;tex
 <p>Tick the box in the form above, then sign in with your email and password, or with Google, to permanently delete your account. This removes your sign-in email, device details, referral code and learning progress from our servers. Progress stored on your device stays until you uninstall the app. Chao Pro gift records are deleted within 30 days if you email us. Google may keep backups for up to 180 days. Store subscriptions must be cancelled in the App Store or Google Play.</p>
 <p>Cannot sign in? Email <a href="mailto:__EMAIL__">__EMAIL__</a> from the account's address with the subject "Delete ChaoChinese account". We delete it within 30 days.</p></div>
 </main><footer>© 2026 ChaoChinese · Liên hệ: <a href="mailto:__EMAIL__">__EMAIL__</a></footer><script>(()=>{
+// Nút Google chỉ được phép chạy trên firebaseapp.com (mã OAuth do Firebase tạo), nên từ web.app chuyển sang đó.
+if(/\.web\.app$/.test(location.hostname)){location.replace(location.href.replace(".web.app",".firebaseapp.com"));return}
 const KEY="__APIKEY__",PROJ="chao-china",GG="615163885910-qirh9hfq9abg2btve811sbp279vl77qv.apps.googleusercontent.com";
 // ?emu=1 chỉ có tác dụng trên localhost (thử với Firebase emulator)
 const local=/^(localhost|127\.0\.0\.1)$/.test(location.hostname),emu=local&&/[?&]emu=1/.test(location.search);
